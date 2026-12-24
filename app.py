@@ -149,9 +149,3 @@ st.caption("Người tạo ứng dụng: Họ tên của bạn — MSSV: MSSV c�
 
 
 
- Lấy địa chỉ IP công khai (dùng để nhập mật khẩu khi truy cập localtunnel)
-print("Sao chép địa chỉ IP dưới đây để điền vào Tunnel Password (nếu được yêu cầu):")
-!curl ipv4.icanhazip.com
-
- Khởi chạy Streamlit ngầm và mở cổng bằng localtunnel
-!streamlit run app.py & npx localtunnel --port 8501
