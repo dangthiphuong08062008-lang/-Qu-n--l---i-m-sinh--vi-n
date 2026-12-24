@@ -146,12 +146,12 @@ st.pyplot(fig)
 # Footer chữ nhỏ
 st.markdown("---")
 st.caption("Người tạo ứng dụng: Họ tên của bạn — MSSV: MSSV của bạn")
-# 1. Cài đặt Streamlit
-!pip install -q streamlit
 
-# 2. Lấy địa chỉ IP công khai (dùng để nhập mật khẩu khi truy cập localtunnel)
+
+
+ Lấy địa chỉ IP công khai (dùng để nhập mật khẩu khi truy cập localtunnel)
 print("Sao chép địa chỉ IP dưới đây để điền vào Tunnel Password (nếu được yêu cầu):")
 !curl ipv4.icanhazip.com
 
-# 3. Khởi chạy Streamlit ngầm và mở cổng bằng localtunnel
+ Khởi chạy Streamlit ngầm và mở cổng bằng localtunnel
 !streamlit run app.py & npx localtunnel --port 8501
