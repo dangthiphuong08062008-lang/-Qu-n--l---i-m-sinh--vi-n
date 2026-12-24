@@ -54,7 +54,7 @@ ax.grid(axis="x", linestyle="--", alpha=0.4)
 
 plt.tight_layout()
 plt.show()
-%%writefile app.py
+
 import matplotlib.pyplot as plt
 import pandas as pd
 import streamlit as st
