@@ -145,7 +145,7 @@ st.pyplot(fig)
 
 # Footer chữ nhỏ
 st.markdown("---")
-st.caption("Người tạo ứng dụng: Họ tên của bạn — MSSV: MSSV của bạn")
+st.caption("Người tạo ứng dụng: Đặng Thị Phượng — MSSV: 044308008072")
 
 
 
