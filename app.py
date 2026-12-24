@@ -26,7 +26,7 @@ def xep_loai(diem):
         return "Yếu"
 
 df["Xep_loai"] = df["Tong_ket"].apply(xep_loai)
-display(df)
+
 #3. Thống kê
 diem_tb = df["Tong_ket"].mean()
 max_diem = df["Tong_ket"].max()
