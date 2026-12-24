@@ -9,7 +9,7 @@ data = {
 }
 
 df = pd.DataFrame(data)
-display(df)
+
 #2. Tính điểm tổng kết
 df["Tong_ket"] = (
     0.20 * df["Chuyen_can"] + 0.30 * df["Giua_ky"] + 0.50 * df["Cuoi_ky"]
